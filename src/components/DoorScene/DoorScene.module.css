@@ -1,0 +1,22 @@
+.scene { padding: 10px; background: #141414; border-radius: 6px; color: #c0c0c0; }
+.header { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid #222; }
+.title { font-size: 0.88rem; font-weight: bold; color: #888; letter-spacing: 0.03em; flex: 1; }
+.statusBadge { padding: 3px 10px; border-radius: 3px; font-size: 0.75rem; font-weight: bold; color: #fff; letter-spacing: 0.08em; }
+.openPct { font-family: 'Courier New', monospace; font-size: 0.8rem; color: #555; }
+.mainLayout { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+.svgWrapper { flex: 1; min-width: 300px; background: #0e0e0e; border-radius: 4px; border: 1px solid #222; overflow: hidden; }
+.svg { width: 100%; height: auto; display: block; }
+.legend { min-width: 200px; max-width: 230px; background: #111; border-radius: 4px; border: 1px solid #222; padding: 10px; }
+.legendSection { margin-bottom: 12px; }
+.legendHeader { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: #444; margin-bottom: 6px; padding-bottom: 3px; border-bottom: 1px solid #1e1e1e; }
+.legendRow { display: flex; align-items: center; gap: 5px; padding: 3px 0; border-bottom: 1px solid #141414; }
+.ledSmall { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; transition: all 0.1s; }
+.legendAddr { font-family: 'Courier New', monospace; font-weight: bold; color: #888; min-width: 30px; font-size: 0.72rem; }
+.legendLabel { flex: 1; color: #666; font-size: 0.72rem; }
+.legendType { color: #333; font-size: 0.65rem; white-space: nowrap; }
+.legendValue { font-family: 'Courier New', monospace; font-weight: bold; font-size: 0.8rem; min-width: 12px; text-align: right; }
+.legendBtn { padding: 2px 6px; background: #111; border: 1px solid #2a2a2a; border-radius: 3px; color: #666; font-size: 0.7rem; cursor: pointer; font-family: 'Courier New', monospace; font-weight: bold; transition: all 0.1s; min-width: 32px; text-align: center; }
+.legendBtn:hover { background: #1e1e1e; color: #aaa; border-color: #3a3a3a; }
+.legendBtn:active { background: #2a2a2a; }
+.hint { margin-top: 10px; padding: 8px; background: #0e0e0e; border-radius: 3px; border-left: 2px solid #333; font-size: 0.72rem; color: #555; line-height: 1.8; }
+.hint strong { color: #777; }

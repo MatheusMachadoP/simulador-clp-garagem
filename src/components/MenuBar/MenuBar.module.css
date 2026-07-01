@@ -1,0 +1,18 @@
+.menuBar { display: flex; align-items: center; gap: 8px; padding: 0 14px; background: #111; border-bottom: 1px solid #1e1e1e; height: 36px; position: relative; z-index: 100; }
+.logo { font-weight: bold; color: #777; font-size: 0.82rem; white-space: nowrap; letter-spacing: 0.05em; }
+.menuGroup { display: flex; gap: 2px; }
+.menuItem { position: relative; }
+.menuItem:hover .dropdown { display: flex; }
+.menuBtn { padding: 5px 12px; background: transparent; border: none; color: #888; font-size: 0.8rem; cursor: pointer; border-radius: 3px; transition: background 0.1s; }
+.menuBtn:hover { background: #1a1a1a; color: #c0c0c0; }
+.dropdown { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; background: #181818; border: 1px solid #2a2a2a; border-radius: 4px; min-width: 200px; padding: 4px; box-shadow: 0 6px 20px rgba(0,0,0,0.6); }
+.dropdown button { padding: 7px 10px; background: transparent; border: none; color: #888; text-align: left; font-size: 0.78rem; cursor: pointer; border-radius: 3px; transition: background 0.1s; width: 100%; }
+.dropdown button:hover { background: #222; color: #c0c0c0; }
+.dropdown hr { border: none; border-top: 1px solid #222; margin: 3px 0; }
+.dropdownWide { min-width: 380px; right: 0; left: auto; }
+.helpContent { padding: 10px; font-size: 0.75rem; color: #888; line-height: 1.5; }
+.helpContent strong { color: #666; display: block; margin-bottom: 5px; }
+.helpContent p { margin: 5px 0 0; color: #555; }
+.helpTable { border-collapse: collapse; width: 100%; margin-bottom: 8px; }
+.helpTable td { padding: 2px 6px; border-bottom: 1px solid #1e1e1e; }
+.helpTable td:first-child { font-family: 'Courier New', monospace; color: #5a8a5a; white-space: nowrap; font-weight: bold; width: 90px; }

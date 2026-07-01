@@ -1,0 +1,13 @@
+.panel { display: flex; align-items: center; gap: 8px; padding: 7px 14px; background: #111; border-bottom: 1px solid #1e1e1e; flex-wrap: wrap; }
+.label { color: #444; font-size: 0.78rem; }
+.btn { padding: 5px 14px; background: #181818; border: 1px solid #2a2a2a; border-radius: 3px; color: #888; font-weight: bold; font-size: 0.78rem; cursor: pointer; transition: all 0.1s; letter-spacing: 0.05em; }
+.btn:hover { background: #222; color: #c0c0c0; border-color: #3a3a3a; }
+.active { background: #2a2010; color: #c8a030; border-color: #4a3a20; }
+.activeStop { background: #2a1010; color: #c04040; border-color: #4a2020; }
+.activeRun { background: #0e2a0e; color: #5a9a5a; border-color: #1e4a1e; }
+.status { display: flex; align-items: center; gap: 5px; font-weight: bold; font-size: 0.78rem; color: #888; }
+.indicator { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.hint { margin-left: 6px; font-size: 0.72rem; color: #c8a030; background: #1e1800; padding: 3px 8px; border-radius: 3px; border: 1px solid #2a2000; animation: pulse 1.5s infinite; }
+.hintRun { margin-left: 6px; font-size: 0.72rem; color: #5a9a5a; background: #0a1a0a; padding: 3px 8px; border-radius: 3px; border: 1px solid #1a3a1a; }
+.cycles { margin-left: auto; font-size: 0.7rem; color: #333; font-family: 'Courier New', monospace; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
