@@ -2,6 +2,12 @@
 
 **Simulador de Controlador Lógico Programável (CLP) com Interface Interativa e Linguagem de Lista de Instrução (IL).**
 
+## Demonstração em Vídeo
+
+[![Simulador - CLP - Portão de Garagem](https://img.youtube.com/vi/yTngIUnUb4c/0.jpg)](https://www.youtube.com/watch?v=yTngIUnUb4c)
+
+[Simulador - CLP - Portão de Garagem](https://www.youtube.com/watch?v=yTngIUnUb4c)
+
 Este projeto foi desenvolvido como trabalho da disciplina de Controladores Lógicos Programáveis do curso de Engenharia de Controle e Automação no IFTM (Instituto Federal do Triângulo Mineiro) - Campus Uberaba.
 
 ## Visão Geral
